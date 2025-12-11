@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🛒 MI CARRITO"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- RecyclerView del carrito -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/carrito_recycler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Separador -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@android:color/darker_gray"
+        android:layout_margin="8dp" />
+
+    <!-- Total -->
+    <TextView
+        android:id="@+id/txt_total"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total: $0.00"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/design_default_color_primary"
+        android:gravity="end"
+        android:layout_margin="8dp" />
+
+    <!-- Campo de dirección -->
+    <EditText
+        android:id="@+id/et_direccion"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="📍 Ingresa dirección de entrega"
+        android:padding="12dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/edittext_background"
+        android:textSize="14sp" />
+
+    <!-- Botón confirmar -->
+    <Button
+        android:id="@+id/btn_confirmar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="✓ CONFIRMAR PEDIDO"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_margin="8dp" />
+
+</LinearLayout>
